@@ -1,5 +1,5 @@
 <!-- Topbar Brand Logo -->
-<a href="index.html" class="md:hidden flex">
+<a href="{{ url('/') }}" class="md:hidden flex">
     <img src="assets/images/logo-sm.png" class="h-6" alt="Small logo">
 </a>
 

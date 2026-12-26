@@ -8,12 +8,12 @@
                     <div class="menu-wrap">
                         <nav class="menu-nav show">
                             <div class="logo d-block d-lg-none">
-                                <a href="index.html"><img src="img/logo/logo.png" alt="Logo"></a>
+                                <a href="{{ url('/') }}"><img src="img/logo/logo.png" alt="Logo"></a>
                             </div>
                             <div class="navbar-wrap main-menu d-none d-lg-flex">
                                 <ul class="navigation left">
                                     <li>
-                                        <a href="index.html">
+                                        <a href="{{ url('/') }}">
                                             <h2>MONITORING DEVIASI HALAMAN III DIPA</h2>
                                         </a>
                                     </li>
