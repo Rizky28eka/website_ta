@@ -3,6 +3,6 @@
         <script>document.write(new Date().getFullYear())</script> © Media Pencatatan Stok Opname
     </div>
     <div class="md:flex hidden gap-2 item-center md:justify-end">
-        Design &amp; Develop by<a href="#" class="text-primary">Putri</a>
+        Design &amp; Develop by <span class="text-primary">Putri</span>
     </div>
 </div>
