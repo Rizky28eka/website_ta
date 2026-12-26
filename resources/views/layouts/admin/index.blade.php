@@ -2,6 +2,7 @@
 <html lang="en">
 
 <head>
+    <meta name="robots" content="noindex, nofollow">
     <meta charset="utf-8">
     <title>Dashboard | FlexAdmin - Tailwind CSS 3 Admin Layout & UI Kit Template</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
